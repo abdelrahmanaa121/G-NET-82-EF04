@@ -80,6 +80,32 @@ namespace G_NET_82_EF04.Migrations
                         .IsUnique();
 
                     b.ToTable("branches");
+
+                    b.HasData(
+                        new
+                        {
+                            Code = "CAI-01",
+                            Address = "Downtown, Cairo",
+                            ManagerID = 1,
+                            Name = "Cairo Main Branch",
+                            PhoneNumber = "0221111111"
+                        },
+                        new
+                        {
+                            Code = "ALX-01",
+                            Address = "Corniche, Alex",
+                            ManagerID = 2,
+                            Name = "Alexandria Branch",
+                            PhoneNumber = "0332222222"
+                        },
+                        new
+                        {
+                            Code = "GIZ-01",
+                            Address = "Dokki, Giza",
+                            ManagerID = 3,
+                            Name = "Giza Branch",
+                            PhoneNumber = "0233333333"
+                        });
                 });
 
             modelBuilder.Entity("G_NET_82_EF04.Models.Customer", b =>
@@ -184,6 +210,32 @@ namespace G_NET_82_EF04.Migrations
                     b.HasKey("Id");
 
                     b.ToTable("managers");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Email = "khaled@nbg.com",
+                            FullName = "Khaled Mansour",
+                            HireDate = new DateTime(2015, 3, 1, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PhoneNumber = "0100000001"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Email = "sara@nbg.com",
+                            FullName = "Sara Hassan",
+                            HireDate = new DateTime(2018, 7, 15, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PhoneNumber = "0100000002"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Email = "omar@nbg.com",
+                            FullName = "Omar Fathy",
+                            HireDate = new DateTime(2020, 1, 10, 0, 0, 0, 0, DateTimeKind.Unspecified),
+                            PhoneNumber = "0100000003"
+                        });
                 });
 
             modelBuilder.Entity("G_NET_82_EF04.Models.Transaction", b =>
